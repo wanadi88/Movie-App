@@ -1,7 +1,7 @@
 
 const API_URL = "https://api.themoviedb.org/3/movie/popular?api_key=c1db535b31ec851ed3ce37a4e4e3d8b3&page=1";
 const IMG_PATH = "https://image.tmdb.org/t/p/w500";
-const SEARCH_API = 'https://api.themoviedb.org/3/search/movie?api_key=c1db535b31ec851ed3ce37a4e4e3d8b3&query="';
+const SEARCH_API = "https://api.themoviedb.org/3/search/movie?api_key=c1db535b31ec851ed3ce37a4e4e3d8b3&query=";
 
 const main = document.getElementById("main");
 const form = document.getElementById("form");
@@ -34,7 +34,7 @@ function showMovies(movies) {
             </div>
             <div class="overview">
                 <h3>Overview</h3>
-                ${overview}
+                <p class="movie-description">${overview}</p>
             </div>
         `
         main.appendChild(movieEl)
@@ -56,11 +56,13 @@ form.addEventListener("submit", (e) => {
 
     const searchTerm = search.value;
 
-    if (searchTerm && searchTerm !== '') {
+    if (searchTerm && searchTerm !== "") {
         getMovies(SEARCH_API + searchTerm)
 
-        search.value = '';
+        search.value = "";
     } else {
         window.location.reload()
     }
 })
+
+
