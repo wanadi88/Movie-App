@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
@@ -10,21 +11,30 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
+
     <link rel="stylesheet" href="style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
-    <title>HutReels-Movie App</title>
+
+    <title>HutReels - Movie App</title>
   </head>
 
   <body>
     <header>
-      <i class="fa-solid fa-video fa-2xl"></i>
-      <h1>HutReels</h1>
-      <form id="form">
-        <input type="text" id="search" class="search" placeholder="search" />
-      </form>
+      <div class="header-inner">
+        <div class="brand">
+          <i class="fa-solid fa-video fa-2xl"></i>
+          <h1>HutReels</h1>
+        </div>
+
+        <form id="form">
+          <input
+            type="text"
+            id="search"
+            class="search"
+            placeholder="Search movies..."
+            aria-label="Search movies"
+          />
+        </form>
+      </div>
     </header>
 
     <main id="main"></main>
